@@ -3,4 +3,3 @@
 Découvrir Shiny | 1_decouvrir.md
 Ma première application | 2_premiere_app.md
 Les données crimesUSA | 3_donnees.md
-Page d'essai | zz_essai.md
